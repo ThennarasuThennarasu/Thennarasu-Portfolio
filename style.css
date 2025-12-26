@@ -311,7 +311,8 @@ nav ul li a{
 .my-pic {
     width: 280px;
     margin-top: -110px;
-    margin-left: -30px;
+    margin-left: -50px;
+    border-radius: 10px;
 }
 
 .round-pic-three {
@@ -1053,6 +1054,7 @@ section, header{
 .hero-section h2 span{
   font-size: 24px;
    display: inline;
+   border: none;
 }
 
 .hero-section p{
@@ -1106,6 +1108,8 @@ section, header{
 
 
 
+
+
 /* about */
 .about-container{
   margin-top: 120px;
@@ -1140,14 +1144,15 @@ section, header{
 }
 
 .about-content-box h2{
-  font-size: 60px;
+  font-size: 40px;
   text-align: center;
 }
 
 .about-content-box h6{
   position: static;
-  font-size: 14px;
-  margin-top: -10px;
+  font-size: 10px;
+  margin-top: -30px !important;
+  margin-left: 80px !important;
 }
 
 .about-content-box p{
@@ -1456,6 +1461,7 @@ nav ul li a{
 .hero-section h2 span{
   font-size: 24px;
    display: inline;
+   border: none;
 }
 
 .hero-section p{
@@ -1545,7 +1551,8 @@ nav ul li a{
 .about-content-box h6{
   position: static;
   font-size: 14px;
-  margin-top: -10px;
+  margin-top: -40px;
+  margin-left: 150px;
 }
 
 .about-content-box p{
@@ -1708,6 +1715,7 @@ nav ul li a{
 .hero-section h2 span{
   font-size: 24px;
    display: inline;
+   border: none;
 }
 
 .hero-section p{
@@ -1761,6 +1769,8 @@ nav ul li a{
 
 
 
+
+
 /* about */
 .about-container{
   margin-top: 120px;
@@ -1797,7 +1807,8 @@ nav ul li a{
 .about-content-box h6{
   position: static;
   font-size: 14px;
-  margin-top: -10px;
+  margin-top: -40px !important;
+  margin-left: 200px;
 }
 
 .about-content-box p{
